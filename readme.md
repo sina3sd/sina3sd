@@ -45,11 +45,11 @@ Passionate about automation, system reliability, and building clean architecture
 
 ----->
 
-
+<!--
 ## 🔥 Contribution Streak
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Sina3sd&theme=tokyonight&hide_border=true" />
 
----
+-->
 <!--
 ## 🏆 GitHub Trophies
 <img src="https://github-profile-trophy.vercel.app/?username=sina3sd&theme=dracula&no-frame=true&margin-w=15&row=1" />

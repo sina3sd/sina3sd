@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <title>Sina3sd — QA Team Lead and Backend Engineer</title>
+  <desc>A geometric circuit with connected API, quality and data nodes in the brand palette.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0b1018"/><stop offset="1" stop-color="#131d29"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" stroke="#25354a" stroke-width="1" fill="none"/></pattern>
+    <clipPath id="crop"><rect x="1" y="1" width="1198" height="358" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#crop)">
+    <rect width="1200" height="360" fill="url(#background)"/>
+    <rect x="715" width="485" height="360" fill="url(#grid)" opacity=".8"/>
+    <path d="M700 0V360" stroke="#263344" stroke-width="1.5"/>
+    <path d="M0 0H225" stroke="#65f0c4" stroke-width="7"/>
+    <path d="M225 0H320" stroke="#b39aff" stroke-width="7"/>
+    <rect x="50" y="38" width="7" height="23" rx="3.5" fill="#65f0c4"/>
+    <text x="70" y="58" font-family="DejaVu Sans Mono, monospace" font-size="19" font-weight="bold" letter-spacing="1.3" fill="#a5b4c6">QA TEAM LEAD / BACKEND ENGINEER</text>
+    <text x="48" y="151" font-family="DejaVu Sans, sans-serif" font-size="82" font-weight="bold" letter-spacing="-5" fill="#f1f5f9">SINA<tspan fill="#65f0c4">3SD</tspan></text>
+    <text x="52" y="198" font-family="DejaVu Sans, sans-serif" font-size="25" fill="#a5b4c6">Quality engineering · Python · APIs</text>
+    <path d="M52 225H625" stroke="#263344" stroke-width="2"/>
+    <rect x="52" y="246" width="168" height="48" rx="24" fill="#1b3d3b"/>
+    <g transform="translate(69 259)" stroke="#65f0c4" stroke-width="2.4" fill="none" stroke-linecap="round">
+      <rect x="4" y="5" width="14" height="17" rx="6"/><path d="M11 5v17M7 5V2m8 3V2M4 10H0m4 6H0m18-6h4m-4 6h4"/>
+    </g>
+    <text x="100" y="276" font-family="DejaVu Sans Mono, monospace" font-size="19" font-weight="bold" fill="#65f0c4">BUG HUNTER</text>
+    <text x="52" y="330" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#f1f5f9">Build. Break. Make it better.</text>
+
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="960" cy="176" r="118" stroke="#263344" stroke-width="1.5" stroke-dasharray="6 8"/>
+      <path d="M960 74V116M960 236V282M837 176h67M1016 176h110" stroke="#65f0c4" stroke-width="2.5"/>
+      <path d="M823 106h37l28 28h23m102 84h22l29 29h85" stroke="#b39aff" stroke-width="2" opacity=".8"/>
+      <rect x="904" y="120" width="112" height="112" rx="22" fill="#152333" stroke="#65f0c4" stroke-width="2.5"/>
+      <path d="M946 152l-22 24 22 24m28-48 22 24-22 24m-9-53-10 58" stroke="#65f0c4" stroke-width="5"/>
+      <rect x="918" y="35" width="84" height="45" rx="12" fill="#152333" stroke="#263344" stroke-width="2"/>
+      <rect x="765" y="153" width="95" height="46" rx="12" fill="#152333" stroke="#263344" stroke-width="2"/>
+      <rect x="1060" y="153" width="104" height="46" rx="12" fill="#152333" stroke="#263344" stroke-width="2"/>
+      <rect x="913" y="279" width="94" height="46" rx="12" fill="#152333" stroke="#263344" stroke-width="2"/>
+      <circle cx="823" cy="106" r="5" fill="#b39aff" stroke="none"/>
+      <circle cx="1149" cy="247" r="5" fill="#b39aff" stroke="none"/>
+    </g>
+    <g font-family="DejaVu Sans Mono, monospace" font-weight="bold" font-size="20" text-anchor="middle" fill="#f1f5f9">
+      <text x="960" y="64">API</text><text x="812.5" y="183">TEST</text>
+      <text x="1112" y="183">DATA</text><text x="960" y="309">SHIP</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="358" rx="24" fill="none" stroke="#263344" stroke-width="2"/>
+</svg>

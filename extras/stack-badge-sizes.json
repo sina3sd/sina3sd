@@ -1,0 +1,102 @@
+{
+  "python": {
+    "text": "Python",
+    "width": 103,
+    "height": 32
+  },
+  "typescript": {
+    "text": "TypeScript",
+    "width": 126,
+    "height": 32
+  },
+  "django": {
+    "text": "Django",
+    "width": 103,
+    "height": 32
+  },
+  "django-rest": {
+    "text": "Django REST APIs",
+    "width": 175,
+    "height": 32
+  },
+  "fastapi": {
+    "text": "FastAPI",
+    "width": 106,
+    "height": 32
+  },
+  "postgresql": {
+    "text": "PostgreSQL",
+    "width": 134,
+    "height": 32
+  },
+  "sql": {
+    "text": "SQL / Relational",
+    "width": 163,
+    "height": 32
+  },
+  "nosql": {
+    "text": "Non-relational DBs",
+    "width": 182,
+    "height": 32
+  },
+  "docker": {
+    "text": "Docker",
+    "width": 102,
+    "height": 32
+  },
+  "portainer": {
+    "text": "Portainer",
+    "width": 119,
+    "height": 32
+  },
+  "traefik": {
+    "text": "Traefik",
+    "width": 101,
+    "height": 32
+  },
+  "harbor": {
+    "text": "Harbor",
+    "width": 102,
+    "height": 32
+  },
+  "linux": {
+    "text": "Linux",
+    "width": 92,
+    "height": 32
+  },
+  "git": {
+    "text": "Git",
+    "width": 75,
+    "height": 32
+  },
+  "pytest": {
+    "text": "Pytest",
+    "width": 99,
+    "height": 32
+  },
+  "selenium": {
+    "text": "Selenium",
+    "width": 118,
+    "height": 32
+  },
+  "playwright": {
+    "text": "Playwright",
+    "width": 127,
+    "height": 32
+  },
+  "postman": {
+    "text": "Postman",
+    "width": 114,
+    "height": 32
+  },
+  "api-testing": {
+    "text": "API Testing",
+    "width": 131,
+    "height": 32
+  },
+  "e2e": {
+    "text": "E2E Automation",
+    "width": 163,
+    "height": 32
+  }
+}

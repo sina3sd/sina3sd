@@ -8,7 +8,7 @@
 4. Upload the entire assets folder to the same repository (the README expects it next to the file).
 5. Commit and open your GitHub profile. Try both GitHub appearance modes.
 
-The PNG banners are local, so the main README does not rely on an external badge or image service. The SVG files are editable sources, included for customization. LinkedIn, Telegram, YouTube, and repository navigation are ordinary links.
+The PNG banners and technology badges are local, so the main README does not rely on an external badge or image service. Keep the assets/stack folder when uploading. The SVG files are editable sources, included for customization. LinkedIn, Telegram, Instagram, YouTube, and repository navigation are ordinary links.
 
 ## Optional automatic GitHub cards
 
@@ -26,4 +26,8 @@ Sources:
 
 ## Customize
 
-The stack reflects the previous profile and the newly confirmed QA Team Lead role, Portainer, Traefik, Harbor, Django REST APIs, and working knowledge of TypeScript. Update it with technologies you have actually used. Add real highlighted projects in the commented template. The social URLs retain the values from the previous README. No changes were made to your GitHub repository by this package.
+The stack reflects the previous profile and the newly confirmed QA Team Lead role, Portainer, Traefik, Harbor, Django REST APIs, Playwright, and working knowledge of TypeScript. Update it with technologies you have actually used. Add real highlighted projects in the commented template. The social URLs retain the values from the previous README, plus the confirmed Instagram handle @sina3sd. No changes were made to your GitHub repository by this package.
+
+### Change technology badges
+
+The tech badge artwork is generated locally by extras/generate-badges.py (requires Python, Pillow and DejaVu Sans fonts). To add a badge, add its text, short lettermark and accent color in the script, run it, and add an image in the matching README section. You can also use regular inline text for new skills.
